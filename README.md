@@ -1,40 +1,40 @@
 # Gabriel Gouvea
 
-**Operations, logistics and technology | Dashboards, automation and practical systems for real business processes**
+**Logistica, operacoes e tecnologia aplicada a processos reais**
 
-I work at the intersection of operational routines and technology, building simple, useful and organized tools to reduce manual work, improve visibility and support better decisions.
+Sou um profissional com vivencia em rotinas operacionais e foco em criar solucoes digitais simples, organizadas e uteis para melhorar controles, reduzir retrabalho e apoiar a tomada de decisao.
 
-My main focus is creating solutions for logistics, administrative control, data organization, process monitoring and internal productivity.
+Atuo principalmente com dashboards, automacoes, planilhas inteligentes e ferramentas internas voltadas para gestao operacional, controle de informacoes e produtividade.
 
-## Professional Focus
+## Areas de atuacao
 
-- Operational process improvement
-- Logistics and inventory control
-- Dashboards and management indicators
-- Excel/VBA automation
-- Web interfaces for internal tools
-- Data organization and reporting
-- AI-assisted productivity and analysis
+- Logistica e controle operacional
+- Organizacao de processos e informacoes
+- Dashboards e indicadores de desempenho
+- Automacao com Excel e VBA
+- Interfaces web com HTML, CSS e JavaScript
+- Relatorios e analise de dados
+- Uso de IA para produtividade e melhoria de processos
 
-## What I Build
+## Projetos selecionados
 
-### Operational Dashboards
+### Dashboards operacionais
 
-Visual tools for tracking indicators, stock movement, occupancy, productivity and operational performance. The goal is to make information easier to understand and decisions faster to make.
+Desenvolvimento de paineis para acompanhamento de indicadores, movimentacoes, produtividade e visao geral de processos. O objetivo e transformar dados dispersos em informacoes claras para acompanhamento e decisao.
 
-### Automation Tools
+### Ferramentas de automacao
 
-Spreadsheets, scripts and internal workflows designed to reduce repetitive tasks, standardize routines and improve reliability in day-to-day operations.
+Criacao de controles automatizados para reduzir tarefas repetitivas, padronizar rotinas e tornar processos administrativos e operacionais mais confiaveis.
 
-### Internal Web Systems
+### Sistemas internos e prototipos web
 
-Lightweight web applications focused on practical use: control panels, data views, operational screens and tools that help teams work with more clarity.
+Construção de telas e ferramentas web para consulta, controle e visualizacao de dados, sempre priorizando praticidade, organizacao e facilidade de uso.
 
-### Administrative Controls
+### Modelos de controle e relatorios
 
-Structured models for monitoring activities, organizing information, generating reports and supporting management routines.
+Estruturacao de planilhas, formularios e relatorios para acompanhar atividades, organizar historicos e facilitar analises de rotina.
 
-## Technical Skills
+## Competencias tecnicas
 
 <p>
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel" />
@@ -42,24 +42,20 @@ Structured models for monitoring activities, organizing information, generating 
   <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
   <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Data%20Analysis-0F766E?style=for-the-badge" alt="Data Analysis" />
-  <img src="https://img.shields.io/badge/Automation-374151?style=for-the-badge" alt="Automation" />
+  <img src="https://img.shields.io/badge/Dados-0F766E?style=for-the-badge" alt="Dados" />
+  <img src="https://img.shields.io/badge/Automacao-374151?style=for-the-badge" alt="Automacao" />
 </p>
 
-## How I Think About Technology
+## Diferencial
 
-Technology is most valuable when it solves a real problem. I like building tools that are clear, maintainable and useful for people who need to make decisions, control processes or save time in their daily work.
+Meu diferencial esta em unir conhecimento de operacao com tecnologia. Antes de criar uma ferramenta, busco entender o problema na pratica: quem usa, qual rotina precisa melhorar, quais dados importam e como a solucao pode economizar tempo.
 
-My background in operations helps me understand the practical side of a problem before turning it into a digital solution.
+Gosto de construir recursos objetivos, bem organizados e proximos da realidade de quem trabalha com processos, controles e resultados.
 
-## Current Direction
+## Em evolucao
 
-I am developing my skills in software development, data analysis and applied AI, with the goal of creating better systems for operations, logistics and business productivity.
-
-## GitHub Activity
-
-This profile is being organized as a professional portfolio. More selected projects and documentation will be added gradually, with a focus on quality, clarity and practical value.
+Este GitHub esta sendo organizado como portfolio profissional. Os proximos projetos publicados terao documentacao clara, imagens, contexto de uso e foco em demonstrar capacidade tecnica aplicada a problemas reais.
 
 ---
 
-**Open to opportunities involving operations, logistics, automation, dashboards, internal tools and technology applied to real business challenges.**
+**Aberto a oportunidades em logistica, operacoes, automacao, dashboards, analise de dados e tecnologia aplicada a negocios.**
