@@ -13,9 +13,9 @@ Tenho vivência em rotinas operacionais e uso tecnologia para resolver problemas
 
 ## Projeto em destaque
 
-**[Warehouse Vision](https://github.com/GabrielGouvea2/warehouse-vision):** protótipo web que transforma uma planilha de estoque em dashboard, mapa 2D e mapa 3D do armazém. Desenvolvido com apoio de IA e publicado com dados fictícios.
+**[Warehouse Vision](https://github.com/gabriel-gouvea/warehouse-vision):** protótipo web que transforma uma planilha de estoque em dashboard, mapa 2D e mapa 3D do armazém. Desenvolvido com apoio de IA e publicado com dados fictícios.
 
-**[Testar online](https://gabrielgouvea2.github.io/warehouse-vision/)**
+**[Testar online](https://gabriel-gouvea.github.io/warehouse-vision/)**
 
 ## Tecnologias
 
